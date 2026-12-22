@@ -198,14 +198,6 @@ An AI and IoT agriculture prototype combining leaf-image disease classification 
 
 ---
 
-### Additional Public Projects
-
-| Project | Description | Key Stack |
-| :--- | :--- | :--- |
-| [**RazorGrow AI**](https://github.com/Sai0045/razorgrow-ai) | Merchant revenue-growth AI agent built for *Razorpay AI Buildathon 2026* — 10 typed tools, policy guardrails, RFM/Apriori fallback engine, and merchant approval workflow. | `FastAPI` · `React 19` · `TypeScript` · `SQLAlchemy` |
-| [**EduAssist AI**](https://github.com/Sai0045/eduassist-ai) | Academic policy RAG assistant with dense cosine retrieval, PDF/DOCX/TXT ingestion, anti-hallucination guardrails, and offline extractive fallback. | `FastAPI` · `FAISS` · `Sentence Transformers` · `Docker` |
-| [**AI Exam Question Generator**](https://github.com/Sai0045/AI-Tool) | Syllabus-driven question paper & marking scheme generator aligned with Bloom's Taxonomy, exporting structured Markdown and JSON. | `Python` · `Gemini API` · `Prompt Engineering` |
-
 <img src="./assets/divider.svg" alt="" width="100%" />
 
 ## Internship Experience
@@ -221,8 +213,7 @@ An AI and IoT agriculture prototype combining leaf-image disease classification 
 - Worked with **Generative AI**, **Prompt Engineering**, **Gemini APIs**, **Google Cloud**, and **Vertex AI**.
 - Built hands-on LLM integration and summarization prototypes during the structured program.
 
-### Clicker Services Pvt. Ltd. — Industrial Internship
-- Completed an industrial internship gaining practical engineering and technical-team exposure.
+
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
